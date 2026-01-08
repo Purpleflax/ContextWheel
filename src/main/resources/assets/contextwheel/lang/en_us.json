@@ -1,0 +1,13 @@
+{
+  "itemGroup.contextwheel": "Example Mod Tab",
+  "block.contextwheel.example_block": "Example Block",
+  "item.contextwheel.example_item": "Example Item",
+
+  "contextwheel.configuration.title": "Context Wheel Configs",
+  "contextwheel.configuration.section.contextwheel.common.toml": "Context Wheel Configs",
+  "contextwheel.configuration.section.contextwheel.common.toml.title": "Context Wheel Configs",
+  "contextwheel.configuration.items": "Item List",
+  "contextwheel.configuration.logDirtBlock": "Log Dirt Block",
+  "contextwheel.configuration.magicNumberIntroduction": "Magic Number Text",
+  "contextwheel.configuration.magicNumber": "Magic Number"
+}
